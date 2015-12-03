@@ -1,7 +1,7 @@
 # Config Manager Specs
 
 ## Introduction
-Game designers often use config files to store the different behaviors of the entities of a game.
+Game designers often use config files to store the different behaviors of the entities in a game.
 It is an easy way to test, tweak and adapt a game without needing a full rebuild. However such files
 are cumbersome to edit and can easily become incredibly numerous, making their management a nightmare.
 This is why the use of a tool can greatly help the management of these files.
