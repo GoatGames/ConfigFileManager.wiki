@@ -81,6 +81,9 @@ The deletion of a base config file should trigger a warning and automatically de
 all the config override of that base.
 
 
+
+## MOCKUP
+![mok](https://cloud.githubusercontent.com/assets/5913483/11572459/6ceefd74-99cf-11e5-8fab-dcf056b5fe78.png)
 ## Compatibility
 Linux/Windows
 
